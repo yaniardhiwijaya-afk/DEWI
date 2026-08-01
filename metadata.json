@@ -1,0 +1,8 @@
+{
+  "name": "Remix CV Dewi Motor - Katalog Sparepart Jayapura",
+  "description": "Katalog suku cadang kendaraan bermotor terlengkap di Jayapura, Papua dari CV Dewi Motor dengan konsultasi AI montir dan pemesanan WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
